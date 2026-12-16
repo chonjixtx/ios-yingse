@@ -1,0 +1,9 @@
+Package: com.ballkeymapper.tweak
+Name: BallKeyMapper
+Version: 0.1
+Description: Keyboard and mouse to touch mapping tweak for com.juzi.balls on iOS 15-16 (RootHide). Custom key-to-coordinate tap, long press, mouse buttons and combo macros.
+Maintainer: WorkBuddy
+Author: WorkBuddy
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.7100)
+Architecture: iphoneos-arm64e
